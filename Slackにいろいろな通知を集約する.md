@@ -15,3 +15,15 @@
 - 予定の15分前にリマインド
 
 App連携でGoogle Calendarを設定
+
+## Instagram
+- 特定のハッシュタグの新規投稿があれば通知する
+
+### Zapierを使う
+※月100件を超えると使えなくなる（有料アカウントにアップグレード必要）
+
+1. triggerをInstagramのNew Tagged Mediaにして通知したいタグを設定
+※1つのZapで1つのタグのみ。複数のタグを設定したい場合は、タグごとにZapを設定する
+
+2. ActionでSlackのSend Direct Messageを設定する
+3. SlackbotからDMで通知が届く 
