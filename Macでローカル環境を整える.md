@@ -3,3 +3,12 @@
 - [【XAMPPもMAMPも不要！】Macで複数のローカルサーバ（バーチャルホスト）を立てる方法 | Web | マイホームブログ | Web屋の芝生DIY](https://web-diy.jp/2017/09/170915_01/)
 - MAMP
 - Local by Flywheel
+
+## htmlでPHPを動かす
+/etc/httpd/conf/httpd.confの中に
+
+`<IfModule mime_module>`
+   `AddType application/x-httpd-php .html`
+`</IfModule>`
+
+を追記する
