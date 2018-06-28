@@ -11,7 +11,7 @@
 - [jQuery – inview.js で画面に表示されたタイミングでアニメーションを開始する ｜ Gimmick log](http://gimmicklog.main.jp/jquery/581/)
 
 # スムーススクロール
-- [Animate.css](https://daneden.github.io/animate.css/)
+- [jQuery非依存のスムーススクロール「smooth-scroll.js」 | ブログ - Blog | 佐藤純平 - Jumpei Sato](https://sakic.jp/blog/web/smooth-scroll)
 
 # cookie
 - [Cookieとセッションをちゃんと理解する](https://qiita.com/hththt/items/07136ad74127999df271)
