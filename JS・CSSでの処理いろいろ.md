@@ -1,3 +1,7 @@
+# クロスブラウザ対応
+IE11のとき、$(function(){}の中に処理を書かないと動かない。
+
+
 # jQuery
 - [順番に処理を実行する$.when()からの.done() - それはきっと幻じゃない](http://mnmnkn.hatenablog.com/entry/javascript-jquery/001)
 
